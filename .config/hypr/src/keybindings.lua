@@ -32,14 +32,34 @@ hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + J", hl.dsp.focus({ direction = "down" }))
 
 -- === Window Movement ===
-hl.bind(mainMod .. " + SHIFT + left", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + SHIFT + right", hl.dsp.focus({ direction = "right" }))
-hl.bind(mainMod .. " + SHIFT + up", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + SHIFT + down", hl.dsp.focus({ direction = "down" }))
-hl.bind(mainMod .. " + SHIFT + H", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.focus({ direction = "right" }))
-hl.bind(mainMod .. " + SHIFT + K", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + SHIFT + J", hl.dsp.focus({ direction = "down" }))
+hl.bind(mainMod .. " + SHIFT + left", hl.dsp.window.move({ direction = "left" }))
+hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ direction = "right" }))
+hl.bind(mainMod .. " + SHIFT + up", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + SHIFT + down", hl.dsp.window.move({ direction = "down" }))
+hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.move({ direction = "left" }))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ direction = "right" }))
+hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
+
+-- === Monitor Navigation ===
+hl.bind(mainMod .. " + CTRL + left", hl.dsp.focus({ monitor = "left" }))
+hl.bind(mainMod .. " + CTRL + right", hl.dsp.focus({ monitor = "right" }))
+hl.bind(mainMod .. " + CTRL + up", hl.dsp.focus({ monitor = "up" }))
+hl.bind(mainMod .. " + CTRL + down", hl.dsp.focus({ monitor = "down" }))
+hl.bind(mainMod .. " + CTRL + H", hl.dsp.focus({ monitor = "left" }))
+hl.bind(mainMod .. " + CTRL + J", hl.dsp.focus({ monitor = "down" }))
+hl.bind(mainMod .. " + CTRL + K", hl.dsp.focus({ monitor = "up" }))
+hl.bind(mainMod .. " + CTRL + L", hl.dsp.focus({ monitor = "right" }))
+
+-- === Move to Monitor ===
+hl.bind(mainMod .. " + SHIFT + CTRL + left", hl.dsp.window.move({ monitor = "left" }))
+hl.bind(mainMod .. " + SHIFT + CTRL + down", hl.dsp.window.move({ monitor = "down" }))
+hl.bind(mainMod .. " + SHIFT + CTRL + up", hl.dsp.window.move({ monitor = "up" }))
+hl.bind(mainMod .. " + SHIFT + CTRL + right", hl.dsp.window.move({ monitor = "right" }))
+hl.bind(mainMod .. " + SHIFT + CTRL + H", hl.dsp.window.move({ monitor = "left" }))
+hl.bind(mainMod .. " + SHIFT + CTRL + J", hl.dsp.window.move({ monitor = "down" }))
+hl.bind(mainMod .. " + SHIFT + CTRL + K", hl.dsp.window.move({ monitor = "up" }))
+hl.bind(mainMod .. " + SHIFT + CTRL + L", hl.dsp.window.move({ monitor = "right" }))
 
 -- === Workspace Management ===
 -- ==== Scratchpad ====
