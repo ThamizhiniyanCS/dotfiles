@@ -7,6 +7,7 @@ local programs = require("src.programs")
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd(programs.terminal)
+	hl.exec_cmd("hypridle")
 	-- hl.exec_cmd("nm-applet")
 	-- hl.exec_cmd("waybar & hyprpaper & firefox")
 end)
