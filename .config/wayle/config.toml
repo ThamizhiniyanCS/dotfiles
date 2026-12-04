@@ -1,0 +1,39 @@
+[bar]
+bg = "transparent"
+rounding = "md"
+button-rounding = "md"
+button-group-rounding = "md"
+
+[[bar.layout]]
+monitor = "*"
+show = true
+left = [
+    "cpu",
+    "ram",
+    "storage",
+    "netstat",
+    "hyprland-workspaces",
+    "systray",
+]
+center = [
+    "clock",
+    "media",
+    "cava",
+    "notifications",
+]
+right = [
+    "battery",
+    "bluetooth",
+    "microphone",
+    "volume",
+    "network",
+    "brightness",
+    "dashboard",
+]
+
+[styling]
+rounding = "md"
+
+[wallpaper]
+engine-enabled = false
+
