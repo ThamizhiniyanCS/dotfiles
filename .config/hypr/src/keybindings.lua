@@ -17,7 +17,7 @@ hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(programs.menu))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
-hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + R", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + W", hl.dsp.group.toggle())
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 
@@ -100,7 +100,7 @@ hl.bind(mainMod .. " + bracketleft", hl.dsp.layout("preselect l"))
 hl.bind(mainMod .. " + bracketright", hl.dsp.layout("preselect r"))
 
 -- === Sizing & Layout ===
-hl.bind(mainMod .. " + V", hl.dsp.layout("togglesplit")) -- dwindle only
+hl.bind(mainMod .. " + SHIFT + V", hl.dsp.layout("togglesplit")) -- dwindle only
 hl.bind(mainMod .. " + CTRL + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "set" }))
 
 -- === Move/resize windows with mainMod + LMB/RMB and dragging ===
@@ -139,3 +139,6 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true 
 
 -- === System Controls ===
 hl.bind(mainMod .. " + SHIFT + P", hl.dsp.dpms({ action = "toggle" }))
+
+-- === Security ===
+hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("loginctl lock-session"))

@@ -1,7 +1,7 @@
 -- Refer to https://wiki.hypr.land/configuring/core/config-options/
 hl.config({
 	general = {
-		gaps_in = 5,
+		gaps_in = 4,
 		gaps_out = 5,
 
 		border_size = 2,
@@ -12,7 +12,7 @@ hl.config({
 		},
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
-		resize_on_border = false,
+		resize_on_border = true,
 
 		-- Please see https://wiki.hypr.land/configuring/extra/tearing/ before you turn this on
 		allow_tearing = false,
