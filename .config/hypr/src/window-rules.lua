@@ -100,6 +100,10 @@ hl.window_rule({
 })
 hl.window_rule({ match = { class = "^(zoom)$" }, float = true })
 
+-- Obsidian --
+hl.window_rule({ match = { title = "^Settings.*Obsidian.*$" }, float = true, center = true })
+hl.window_rule({ match = { title = "^Community plugins.*Obsidian.*$" }, float = true, center = true })
+
 -- Picture-in-Picture
 hl.window_rule({ match = { title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.*)$" }, float = true })
 hl.window_rule({ match = { title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.*)$" }, keep_aspect_ratio = true })
